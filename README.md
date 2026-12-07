@@ -1,5 +1,7 @@
 # Fieldwise
 
+> **© 2026 Hitha Kishore. All rights reserved.** Shared for portfolio viewing only. No copying, reuse or derivative work without written permission. See [LICENSE](LICENSE).
+
 **Your next move, made clear.**
 
 Fieldwise carries one equipment problem from the support call to a verified fix on a technician's phone. It gives no repair steps until a person confirms the exact model and revision. Then every step is cited to a manual page, pinned to a reviewer-approved procedure version, and recorded in an audit trail.
@@ -313,4 +315,4 @@ More in [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
 
 ## License
 
-Apache 2.0, see [LICENSE](LICENSE). Built by Hitha Kishore.
+© 2026 Hitha Kishore. All rights reserved. This repository is shared for portfolio viewing only; no permission is granted to copy, modify, distribute or use it without written consent. See [LICENSE](LICENSE). Versions published before December 7, 2026 were released under Apache 2.0.
