@@ -3,12 +3,16 @@ Copyright (c) 2026 Hitha Kishore. All rights reserved.
 This repository and everything in it (source code, documentation, designs,
 data models, prompts, screenshots, videos and other materials) is the
 proprietary work of Hitha Kishore. It is made publicly visible for portfolio
-viewing only.
+viewing and evaluation only.
 
-No license or other right is granted to copy, modify, merge, publish,
-distribute, sublicense, sell, deploy, train machine-learning models on, or
-otherwise use this work, in whole or in part, for any purpose, without the
-prior written permission of the copyright holder.
+You may view this code and run it locally for personal evaluation only
+(for example, to assess the author's work). Any other use requires written
+permission.
+
+Except as stated above, no license or other right is granted to copy, modify,
+merge, publish, distribute, sublicense, sell, deploy, train machine-learning
+models on, or otherwise use this work, in whole or in part, for any purpose,
+without the prior written permission of the copyright holder.
 
 Viewing this repository on GitHub does not grant any rights beyond those
 required by GitHub's Terms of Service.
